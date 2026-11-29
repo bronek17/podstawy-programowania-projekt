@@ -189,5 +189,9 @@ int main()
     printf("RAZEM:                %6d zl\n", suma);
     printf("===============================\n");
 
+	printf("\nNacisnij Enter, aby zakonczyc.");
+    while (getchar() != '\n');
+    getchar();
+    
     return 0;
 }
