@@ -168,7 +168,7 @@ int dodatkowe()
 int main()
 {
     printf("PROGRAM DO LICZENIA CEN USLUG DLA ORAW-TRANS\n");
-    printf("Aktualizacja stawek: 29.11/2026\n");
+    printf("Aktualizacja stawek: 29.11.2026\n");
 
     int koszt_puste = puste();
     int koszt_pilotaz = pilotaz();
