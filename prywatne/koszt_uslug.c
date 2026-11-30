@@ -156,10 +156,10 @@ int dodatkowe()
 
 int main()
 {
-    printf("\n============================================\n");
-    printf("PROGRAM DO LICZENIA CEN USLUG DLA ORAW-TRANS\n");
+    printf("\n===============================\n");
+    printf("PROGRAM DO WYCEN DLA ORAW-TRANS\n");
     printf("Aktualizacja stawek: 29.11.2026\n");
-    printf("============================================\n");
+    printf("===============================\n");
 
     int koszt_puste = puste();
     int koszt_zaladowane = zaladowane();
@@ -189,7 +189,7 @@ int main()
     printf("RAZEM:                %6d zl\n", suma);
     printf("===============================\n");
 
-	printf("\nNacisnij Enter, aby zakonczyc.");
+    printf("\nNacisnij enter, aby zakonczyc.");
     while (getchar() != '\n');
     getchar();
     
