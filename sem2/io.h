@@ -2,6 +2,8 @@
 #define _IO_H
 
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 typedef struct _data
 {
@@ -11,5 +13,6 @@ typedef struct _data
 } Data;
 
 int read( FILE * file, Data * tab, int max_n );
+int print( Data * tab, int n );
 
 #endif
