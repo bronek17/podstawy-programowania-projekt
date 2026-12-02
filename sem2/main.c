@@ -1,15 +1,15 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include "io.h"
 
 int main(int argc, char *argv[])
 {
-	FILE * fin = fopen(argv[1], "r");
 	char bufor[255];
+	Data table[100];
 	
-	while ( fgets(bufor, 254, fin) != NULL)
-	{
-		printf("%s", bufor);
-	}
+	FILE * fin = fopen(argv[1], "r");
+	
+	read(fin, table, 3);
 	
 	fclose(fin);
 	
