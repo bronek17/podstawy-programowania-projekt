@@ -10,6 +10,7 @@ typedef struct _data
 	char name[50];
 	int id;
 	float grade;
+	float ects;
 } Data;
 
 int read( FILE * file, Data * tab, int max_n );

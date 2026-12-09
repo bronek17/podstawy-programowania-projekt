@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include "io.h"
 #include "stats.h"
+#include "utils.h"
 
 int main(int argc, char *argv[])
 {
@@ -11,13 +12,21 @@ int main(int argc, char *argv[])
 	
 	FILE * fin = fopen(argv[1], "r");
 	
-	n = read(fin, table, 3);
+	n = read(fin, table, 100);
 	printf("Wczytalem %d wierszy.\n", n);
 	
 	fclose(fin);
 	
 	print(table, n);
-	printf("Srednia ocena: %.3f\n", avg_grade(table,n));
+	printf("Srednia ocena arytmetyczna (wazona): %.3f (%.3f)\n", 
+		avg_grade(table,n, ARITHMETIC),
+		avg_grade(table,n, ECTS_WEIGHTED)
+	);
+	printf("Min ocena: %.3f\n", min_grade(table,n));
+	printf("Max ocena: %.3f\n", max_grade(table,n));
+	
+	sort_grade(table,n);
+	print(table, n);
 	
 	return 0;
 }
